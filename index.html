@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salendra Tirta — Bio Link</title>
+<meta name="description" content="Semua link penting saya di satu tempat.">
+<style>
+  :root {
+    --bg: #eef2ee;
+    --ink: #17231c;
+    --muted: #55655b;
+    --card: #ffffff;
+    --line: #17231c;
+    --accent: #2f6f4e;
+    --shadow: #17231c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101a14;
+      --ink: #e8f0ea;
+      --muted: #9bb0a2;
+      --card: #18261e;
+      --line: #e8f0ea;
+      --accent: #7cc9a0;
+      --shadow: #e8f0ea;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    padding: 48px 20px 40px;
+  }
+  main { width: 100%; max-width: 440px; }
+  .avatar {
+    width: 96px; height: 96px;
+    border-radius: 50%;
+    border: 3px solid var(--line);
+    background: var(--accent);
+    color: var(--bg);
+    display: grid; place-items: center;
+    font-size: 40px; font-weight: 700;
+    margin: 0 auto 18px;
+    overflow: hidden;
+  }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    text-align: center;
+    margin: 0 0 6px;
+    letter-spacing: -0.5px;
+  }
+  .bio {
+    text-align: center;
+    color: var(--muted);
+    margin: 0 auto 32px;
+    max-width: 34ch;
+    line-height: 1.5;
+  }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  a.link {
+    display: block;
+    padding: 16px 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--ink);
+    text-decoration: none;
+    background: var(--card);
+    border: 2px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 4px 4px 0 var(--shadow);
+    transition: transform .12s, box-shadow .12s;
+  }
+  a.link:hover, a.link:focus-visible {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--shadow);
+    outline: none;
+  }
+  a.link:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  a.link.main { background: var(--accent); color: var(--bg); }
+  .ad {
+    margin-top: 28px;
+    min-height: 120px;
+    display: grid; place-items: center;
+    text-align: center;
+    padding: 16px;
+    border: 2px dashed var(--line);
+    border-radius: 14px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .ad small { display: block; font-size: 12px; margin-bottom: 4px; }
+  footer { text-align: center; margin-top: 36px; font-size: 13px; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { a.link { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <!-- Ganti huruf "S" dengan <img src="foto.jpg" alt="Foto profil"> kalau punya foto -->
+  <div class="avatar">S</div>
+  <h1>Salendra Tirta</h1>
+  <p class="bio">Content creator & desainer. Semua link penting ada di bawah ini.</p>
+
+  <ul>
+    <!-- Ganti href dan teks sesuai kebutuhan. Salin satu <li> untuk menambah link. -->
+    <li><a class="link main" href="https://wa.me/6281234567890">Chat WhatsApp</a></li>
+    <li><a class="link" href="https://instagram.com/username">Instagram</a></li>
+    <li><a class="link" href="https://tiktok.com/@username">TikTok</a></li>
+    <li><a class="link" href="https://youtube.com/@username">YouTube</a></li>
+    <li><a class="link" href="https://username.github.io/portofolio">Portofolio</a></li>
+  </ul>
+
+  <!-- Kotak iklan: ganti isi di dalam <aside> dengan kode iklan (AdSense, banner, dll) -->
+  <aside class="ad" aria-label="Iklan">
+    <div><small>Iklan</small>Tempat iklan 300 × 120</div>
+  </aside>
+
+  <footer>© 2026 Salendra Tirta</footer>
+</main>
+</body>
+</html>
